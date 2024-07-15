@@ -6,7 +6,7 @@ Out of factory, the ESP32-C6 will be blank and need to be put in `bootloader` mo
   3. Wait until the USB is detected in the host computer 
   4. Press and Hold `BOOT` and `RESET` button
 
-<p align="center"><img src="https://media.githubusercontent.com/media/teapotlaboratories/plantpal/main/docs/images/device_button.jpg" alt="plantpal-buttons"  width="20%" height="20%"/><br><b>Plantpal buttons</b></p>
+<p align="center"><img src="https://media.githubusercontent.com/media/teapotlaboratories/plantpal/main/docs/images/device_button.jpg" alt="plantpal-buttons"  width="30%" height="30%"/><br><b>Plantpal buttons</b></p>
 
   5. Release `RESET` button 
   6. Wait couple seconds
